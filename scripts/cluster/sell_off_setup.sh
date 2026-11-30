@@ -11,6 +11,7 @@
 #   bash scripts/cluster/sell_off_setup.sh robustness # the robustness set on the new rule (136 pieces), on its own
 #   bash scripts/cluster/sell_off_setup.sh maprun     # one East Grinstead full-grid run with the hourly operation
 #                                                     # saved, for the maps, workbooks and explainer (26 Nov)
+#   bash scripts/cluster/sell_off_setup.sh retry      # the two of those that ran out of time, at 12 h (30 Nov)
 #   bash scripts/cluster/sell_off_setup.sh sites      # the 26-site central set on the sell-off (77 pieces, 27 Nov)
 # The "before" is the old central runs at site 23 (uk_sites_2025_checks_none/central, made on 9893e62
 # off grid and e469668 on the grid; nothing but the sell-off changed since), so the old_lives pieces
@@ -49,6 +50,11 @@ if [ "${1:-}" = maprun ]; then
         echo "optimisation_outputs/uk_sites_2025_sell_off already exists: move it aside first. Nothing submitted."; exit 1
     fi
     sub "East Grinstead full grid, hourly operation saved" sell_off_maprun_eg.txt 1 6gb 8
+    exit 0
+fi
+if [ "${1:-}" = retry ]; then
+    # Added 30 Nov 2026: site 18 off grid and site 25 full grid ran past 3 h / 5 h on 27 Nov.
+    sub "26 sites on the sell-off, two pieces again" sell_off_sites_retry.txt 1 6gb 12
     exit 0
 fi
 if [ "${1:-}" = sites ]; then

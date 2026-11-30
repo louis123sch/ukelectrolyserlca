@@ -1,0 +1,4 @@
+# 30 Nov 2026: the two 26-site pieces that hit their limit on 27 Nov (site 18 off grid at 3 h, site 25
+# full grid at 5 h), again with a 12 h limit. Finished sites skip themselves.
+scripts/uk_sites.py --set central --no-summary --levels offgrid --sites 18 --out uk_sites_2025_sell_off
+scripts/uk_sites.py --set central --no-summary --levels full --sites 25 --out uk_sites_2025_sell_off
