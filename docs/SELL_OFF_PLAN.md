@@ -49,7 +49,7 @@ the previous sign-off CSVs kept in `Desktop/cluster_transfer/sell_off_26nov/old_
 - **26-site results, collected 30 Nov** (`uk_sites_2025_sell_off/summary.csv`, against
   `uk_sites_2025_central`): 74 of 77 back. Site 3 at 25 MW has no grid room (as on the old rule);
   site 18 off grid and site 25 full grid hit their 3 h / 5 h limits and were resubmitted at 12 h
-  (`sell_off_setup.sh retry`). At both curve ends no technology added or dropped anywhere (site 8's
+  (`sell_off_setup.sh retry`, batch **57988**). At both curve ends no technology added or dropped anywhere (site 8's
   lowest-cost battery 1.2 -> 0.6 MWh, under the 1 MWh line). Lowest cost: +2.2 % median (1.9-2.4 %),
   carbon +3.3 % median (0.3-5.9 %), median wind -3 to -7 MW and solar -11 to -18 MW by level, gas
   engines unchanged. Lowest carbon: identical designs, cost +1.9 to +2.9 %. Hydrogen still used at
